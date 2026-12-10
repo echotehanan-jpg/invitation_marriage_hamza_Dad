@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google" content="notranslate">
-    <title>دعوة زفاف حنان و رضوان | قصر السفراء</title>
+    <title>دعوة زفاف R &amp; H | قصر السفراء</title>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -12,10 +12,10 @@
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <!-- Google Fonts: Amiri & Cairo & Tajawal -->
+    <!-- Google Fonts: Amiri, Cairo, Tajawal & Great Vibes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&family=Great+Vibes&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     
     <script>
         tailwind.config = {
@@ -33,6 +33,7 @@
                         amiri: ['Amiri', 'serif'],
                         cairo: ['Cairo', 'sans-serif'],
                         tajawal: ['Tajawal', 'sans-serif'],
+                        monogram: ['Great Vibes', 'cursive'],
                     }
                 }
             }
@@ -73,6 +74,13 @@
             border: 3px double rgba(184, 139, 53, 0.65);
         }
 
+        .monogram-medallion {
+            position: relative;
+            background: radial-gradient(circle at center, rgba(255, 252, 245, 0.98) 0%, rgba(244, 234, 214, 0.88) 72%, rgba(184, 139, 53, 0.18) 100%);
+            border: 1.5px solid rgba(184, 139, 53, 0.55);
+            box-shadow: 0 10px 25px rgba(138, 98, 30, 0.12), inset 0 0 18px rgba(184, 139, 53, 0.12);
+        }
+
         .gold-divider {
             display: flex;
             align-items: center;
@@ -104,7 +112,7 @@
         <div class="max-w-4xl mx-auto flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-creamBg text-sm font-cairo font-semibold">
                 <i class="fa-solid fa-crown text-goldPrimary"></i>
-                <span>دعوة زفاف حنان &amp; رضوان</span>
+                <span class="font-monogram text-2xl tracking-wider gold-text-gradient">R &amp; H</span>
             </div>
             <button type="button" onclick="downloadInvitation()" class="text-xs sm:text-sm bg-goldPrimary hover:bg-goldDark text-white font-bold px-4 py-1.5 rounded-full transition flex items-center gap-2 shadow-sm cursor-pointer">
                 <i class="fa-solid fa-download"></i>
@@ -159,22 +167,22 @@
                 <i class="fa-solid fa-diamond text-goldPrimary text-xs"></i>
             </div>
 
-            <!-- أسماء العروسين -->
-            <div class="py-2 sm:py-4">
-                <p class="text-goldLight font-cairo text-sm sm:text-base mb-4 font-semibold">
+            <!-- المونوغرام: R ثم & ثم H كل واحد في سطر -->
+            <div class="py-3 sm:py-5" dir="ltr">
+                <p dir="rtl" class="text-goldLight font-cairo text-sm sm:text-base mb-5 font-semibold">
                     تتشرف عائلتا العروسين بدعوتكم لحضور حفل زفاف
                 </p>
-                
-                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6 my-2">
-                    <h1 id="display-bride" class="font-amiri text-5xl sm:text-7xl font-bold gold-text-gradient py-2 animate-float">
-                        حنان
-                    </h1>
-                    <span class="font-amiri text-3xl sm:text-4xl text-goldPrimary bg-emeraldDark w-12 h-12 rounded-full flex items-center justify-center border border-goldPrimary/50 shadow-sm">
+
+                <div class="monogram-medallion inline-flex flex-col items-center justify-center gap-1 sm:gap-2 px-10 py-6 sm:px-14 sm:py-8 rounded-full select-none animate-float">
+                    <span id="display-groom" class="font-monogram text-6xl sm:text-8xl leading-none gold-text-gradient px-2">
+                        R
+                    </span>
+                    <span class="font-monogram text-4xl sm:text-5xl leading-none text-goldPrimary/85 px-1">
                         &amp;
                     </span>
-                    <h1 id="display-groom" class="font-amiri text-5xl sm:text-7xl font-bold gold-text-gradient py-2 animate-float">
-                        رضوان
-                    </h1>
+                    <span id="display-bride" class="font-monogram text-6xl sm:text-8xl leading-none gold-text-gradient px-2">
+                        H
+                    </span>
                 </div>
             </div>
 
@@ -197,7 +205,7 @@
                 </div>
                 <div class="flex flex-col items-center justify-center border-r border-goldPrimary/30 pr-2">
                     <span class="text-xs text-goldLight font-cairo font-semibold">الساعة</span>
-                    <span id="display-time" class="text-lg sm:text-xl font-bold text-goldPrimary font-cairo mt-1">20:00 مساءً</span>
+                    <span id="display-time" class="text-lg sm:text-xl font-bold text-goldPrimary font-cairo mt-1">19:00 مساءً</span>
                 </div>
             </div>
 
@@ -277,18 +285,18 @@
     <!-- تذييل الصفحة -->
     <footer class="w-full py-6 text-center text-creamBg/70 text-xs sm:text-sm border-t border-goldPrimary/30 bg-emeraldDark/95">
         <p class="font-amiri text-base text-goldLight font-bold mb-1">دامت الأفراح في دياركم عامرة</p>
-        <p>حنان &amp; رضوان • قصر السفراء - الدار البيضاء</p>
+        <p><span class="font-monogram text-2xl text-goldPrimary">R &amp; H</span> • قصر السفراء - الدار البيضاء</p>
     </footer>
 
     <script>
         const weddingData = {
             guestName: 'الإخوة الأعزاء حمزة داد ،عبد الكريم داد ويوسف داد',
-            bride: 'حنان',
-            groom: 'رضوان',
+            bride: 'H',
+            groom: 'R',
             day: 'الجمعة',
             dateText: '1 يناير 2027',
-            time: '20:00 مساءً',
-            countdownDate: '2027-01-01T20:00',
+            time: '19:00 مساءً',
+            countdownDate: '2027-01-01T19:00',
             venue: 'قاعة الأفراح والمناسبات قصر السفراء (Palais des Ambassadeurs)',
             address: 'طريق الجديدة، ليساسفة، الدار البيضاء',
             message: '"بكل فرح وسرور، نتشرف بدعوتكم لمشاركتنا فرحة العمر في ليلة من ليالي ألف ليلة وليلة، حضوركم يزيد ليلتنا بهجة ونوراً."'
@@ -320,7 +328,7 @@
             if (distance < 0) {
                 document.getElementById('countdown-container').innerHTML = `
                     <div class="col-span-4 bg-emeraldDeep border border-goldPrimary rounded-xl p-4 text-goldPrimary font-amiri text-2xl">
-                        ألف مبروك للعروسين حنان و رضوان!
+                        ألف مبروك للعروسين <span class="font-monogram text-3xl">R &amp; H</span>!
                     </div>
                 `;
                 return;
@@ -344,7 +352,7 @@
             const a = document.createElement('a');
             const safeGuest = weddingData.guestName.replace(/[^\p{L}\p{N}\s-]/gu, '').trim().replace(/\s+/g, '_');
             a.href = url;
-            a.download = `invitation-${safeGuest || 'hanan-redouan'}.html`;
+            a.download = `invitation-${safeGuest || 'r-h'}.html`;
             document.body.appendChild(a);
             a.click();
             document.body.removeChild(a);
